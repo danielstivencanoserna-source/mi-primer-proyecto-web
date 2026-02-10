@@ -1,0 +1,128 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Fondo general */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+/* Card del formulario */
+.Formulario-ppal {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Encabezado */
+.formulario-encabezado {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-icono img {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+.formulario-encabezado h1 {
+    font-size: 26px;
+    color: #111827;
+}
+
+.formulario-encabezado p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Grupos del formulario */
+.formulario-grupo {
+    margin-bottom: 18px;
+}
+
+.formulario-grupo label {
+    display: block;
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+/* Inputs con iconos */
+.input,
+.input-field {
+    display: flex;
+    align-items: center;
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+.input span,
+.input-field span {
+    color: #6b7280;
+    margin-right: 8px;
+}
+
+.input input,
+.input-field input {
+    border: none;
+    outline: none;
+    width: 100%;
+    background: transparent;
+    font-size: 14px;
+}
+
+/* Botón */
+.formulario-botones {
+    margin-top: 20px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #4f46e5;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #4338ca;
+}
+
+/* Pie del formulario */
+.formulario-pie {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.formulario-pie a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.formulario-pie a:hover {
+    text-decoration: underline;
+}
